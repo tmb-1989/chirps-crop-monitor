@@ -41,6 +41,11 @@ PRODUCTS = {
            "east/dekadal/wrsi-chirps-etos/eastl", list(range(10, 34))),
     "wa": ("West Africa millet, May-Nov",
            "west/dekadal/wrsi-chirps-etos/west", list(range(13, 34))),
+    # no crop-specific product covers the humid Gulf of Guinea coast
+    # (southern Ghana, Benin): a window only, so the audit can test the
+    # database candidates over those zones' major season
+    "gm": ("Gulf of Guinea major season, Mar-Jul (no crop product)",
+           None, list(range(7, 22))),
 }
 FRACTIONS = (0.2, 0.4, 0.6, 0.8, 1.0)   # audit sample points in a season
 SEASONS = range(2002, 2027)
@@ -80,6 +85,8 @@ def fetch(code: str, season: int, dekad: int) -> str:
 def main() -> int:
     bad = 0
     for code in PRODUCTS:
+        if PRODUCTS[code][1] is None:
+            continue
         for season in SEASONS:
             for dekad in sample_dekads(code):
                 res = fetch(code, season, dekad)

@@ -228,8 +228,12 @@ def skill() -> pd.DataFrame:
     soil = cand["soilmoisture-0-100cm_global_month_pctm"]
     rows, series = [], []
     for code, (_label, _p, dks) in PRODUCTS.items():
-        covered = cov.index[cov.get(code, pd.Series(dtype=float))
-                            .fillna(0) >= MIN_COVER]
+        if _p is None:      # window-only: zones no crop product covers
+            real = [c for c in PRODUCTS if PRODUCTS[c][1] and c in cov]
+            covered = cov.index[cov[real].fillna(0).max(axis=1) < MIN_COVER]
+        else:
+            covered = cov.index[cov.get(code, pd.Series(dtype=float))
+                                .fillna(0) >= MIN_COVER]
         zc = zones[zones.zone_key.isin(covered)].dropna(
             subset=["commodity", "share_national"])
         zc = zc[zc.commodity.isin(FAO_ITEM)]

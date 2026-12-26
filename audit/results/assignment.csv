@@ -1,0 +1,30 @@
+iso3,commodity,product,season,n,zones,share,assigned,r_end,r_diff,usable_from,best_unsupported,crop_do,crop_eo,crop_er,land_pctm,rain,soil,sos
+BEN,Maize,gm,Mar-Jul (no crop product),23,8,0.61,none,,,,land_pctm 0.01/0.07,,,,0.01,-0.14,-0.15,
+CIV,Rice,wa,May-Nov,23,1,0.08,none,,,,soil 0.22/0.17,0.07,0.07,0.07,0.11,-0.05,0.22,0.08
+ETH,Maize,ee,Mar-Nov,23,2,0.38,none,,,,crop_do 0.23/0.21,0.23,0.23,0.14,0.18,0.15,0.15,0.18
+ETH,Maize,ek,Mar-Sep,23,1,0.16,none,,,,sos 0.33/0.31,0.17,0.17,0.18,0.0,0.15,0.04,0.33
+ETH,Maize,el,Mar-Nov (grains),23,2,0.38,none,,,,sos 0.31/0.23,0.15,0.15,0.09,0.18,0.05,0.15,0.31
+ETH,Wheat,ee,Mar-Nov,23,2,0.17,none,,,,land_pctm 0.06/-0.13,-0.07,-0.07,-0.1,0.06,-0.34,-0.28,-0.19
+ETH,Wheat,el,Mar-Nov (grains),23,2,0.17,none,,,,land_pctm 0.06/-0.13,-0.15,-0.15,-0.16,0.06,-0.32,-0.28,-0.15
+GHA,Maize,gm,Mar-Jul (no crop product),23,4,0.25,none,,,,soil 0.27/-0.14,,,,-0.02,0.0,0.27,
+GHA,Maize,wa,May-Nov,23,3,0.46,rain,0.46,0.4,0.2,,0.28,0.29,0.28,0.17,0.46,0.25,0.11
+KEN,Maize,ee,Mar-Nov,23,12,0.61,crop_do,0.5,0.59,0.4,,0.5,0.5,0.49,-0.01,0.41,0.26,0.27
+KEN,Maize,el,Mar-Nov (grains),23,13,0.65,crop_do,0.52,0.61,0.2,,0.52,0.52,0.49,-0.02,0.35,0.26,0.25
+KEN,Maize,et,Oct-Feb,23,13,0.65,none,,,,rain 0.23/0.32,0.15,0.15,0.19,0.12,0.23,0.19,0.03
+MDG,Maize,sa,Oct-May,23,4,0.33,none,,,,sos 0.05/0.01,-0.06,-0.06,-0.07,-0.04,-0.08,-0.06,0.05
+MOZ,Maize,sa,Oct-May,23,7,0.99,land_pctm,0.48,0.81,0.8,,0.2,0.2,0.23,0.48,0.2,0.38,0.01
+MWI,Maize,sa,Oct-May,23,2,0.93,crop_er,0.42,0.59,0.8,,0.42,0.42,0.42,0.07,0.28,0.22,0.18
+NGA,Maize,wa,May-Nov,23,8,0.44,none,,,,land_pctm 0.27/0.39,-0.16,-0.16,-0.15,0.27,-0.13,0.23,-0.08
+RWA,Sorghum,ee,Mar-Nov,23,4,1.06,none,,,,rain 0.22/0.15,0.14,0.14,0.15,0.21,0.22,0.12,0.11
+RWA,Sorghum,el,Mar-Nov (grains),23,4,1.06,sos,0.36,0.22,0.2,,0.17,0.17,0.18,0.21,0.14,0.12,0.36
+RWA,Sorghum,et,Oct-Feb,23,4,1.06,none,,,,sos 0.23/0.07,0.04,0.04,0.05,0.07,0.08,0.03,0.23
+TZA,Maize,ee,Mar-Nov,23,3,0.12,crop_do,0.39,0.68,0.4,,0.39,0.39,0.34,0.37,0.28,0.34,0.24
+TZA,Maize,el,Mar-Nov (grains),23,3,0.12,crop_do,0.37,0.5,0.2,,0.37,0.37,0.35,0.37,0.26,0.34,0.29
+TZA,Maize,et,Oct-Feb,23,3,0.12,none,,,,soil -0.00/-0.02,-0.31,-0.31,-0.17,-0.02,-0.1,-0.0,-0.52
+TZA,Maize,sa,Oct-May,23,11,0.59,none,,,,crop_do 0.32/0.51,0.32,0.27,0.27,0.24,0.12,0.2,-0.14
+UGA,Maize,ee,Mar-Nov,23,3,0.52,none,,,,land_pctm 0.10/-0.09,0.0,0.0,-0.0,0.1,-0.16,0.07,-0.43
+UGA,Maize,el,Mar-Nov (grains),23,3,0.52,none,,,,land_pctm 0.10/-0.09,-0.11,-0.11,-0.12,0.1,-0.09,0.07,-0.22
+UGA,Maize,et,Oct-Feb,23,1,0.23,none,,,,sos 0.43/0.05,0.14,0.14,0.14,-0.05,-0.12,-0.02,0.43
+ZAF,Maize,sa,Oct-May,23,4,0.65,crop_er,0.62,0.64,0.4,,0.37,0.37,0.62,0.1,0.61,0.38,0.43
+ZMB,Maize,sa,Oct-May,23,4,0.21,crop_do,0.58,0.5,0.6,,0.58,0.57,0.57,0.22,0.31,0.35,-0.46
+ZWE,Maize,sa,Oct-May,23,6,0.53,soil,0.48,0.7,0.8,,0.22,0.23,0.23,0.19,0.24,0.48,0.34

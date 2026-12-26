@@ -17,7 +17,8 @@ import pandas as pd
 OUT = pathlib.Path(__file__).resolve().parent / "results"
 R_MIN, RDIFF_MIN = 0.35, 0.20
 SEASON = {"sa": "Oct-May", "ee": "Mar-Nov", "et": "Oct-Feb",
-          "ek": "Mar-Sep", "el": "Mar-Nov (grains)", "wa": "May-Nov"}
+          "ek": "Mar-Sep", "el": "Mar-Nov (grains)", "wa": "May-Nov",
+          "gm": "Mar-Jul (no crop product)"}
 
 
 def main() -> int:

@@ -13,3 +13,4 @@ data/alert_email.json
 db/monitor.sqlite
 venv-deploy/
 data/zones/weights.npz
+audit/results/skill_series.csv
